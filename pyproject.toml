@@ -1,0 +1,6 @@
+[project]
+name = "diskrep-cli"
+version = "0.1.0"
+description = "Summarize disk usage per top-level directory"
+authors = [{ name = "Paige Dawson" }]
+requires-python = ">=3.10"
